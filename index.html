@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Captain's Portfolio | Kanokpol Kaewsri</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400&family=VT323&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <span class="logo-icon">❯</span>
+                Captain
+            </a>
+            <button class="nav-toggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="hero-terminal">
+                <div class="terminal-header">
+                    <span class="terminal-dot"></span>
+                    <span class="terminal-dot"></span>
+                    <span class="terminal-dot"></span>
+                    <span class="terminal-title">captain@portfolio:~$</span>
+                </div>
+                <div class="terminal-body">
+                    <p class="typewriter"><span class="prompt">></span> Hello World, I'm <span class="highlight">Captain</span></p>
+                    <p class="subtitle">CS Student @ RMUTT | Creative Coder</p>
+                    <div class="hero-buttons">
+                        <a href="user_input_files/Resume_Kanokpol_Kaewsri_EN.pdf" class="btn btn-primary" download>
+                            ↓ Download Resume
+                        </a>
+                        <a href="#projects" class="btn btn-secondary">
+                            → View Projects
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>↓</span>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-grid">
+                <div class="character-card">
+                    <div class="character-avatar">
+                        <div class="avatar-placeholder">
+                            <span>C</span>
+                        </div>
+                    </div>
+                    <div class="character-info">
+                        <h3>Kanokpol Kaewsri</h3>
+                        <p class="nickname">"Captain"</p>
+                    </div>
+                </div>
+                <div class="stats-card">
+                    <h3 class="stats-title">// Character Stats</h3>
+                    <div class="stats-grid">
+                        <div class="stat-item">
+                            <span class="stat-label">Class</span>
+                            <span class="stat-value">CS Student</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-label">Level</span>
+                            <span class="stat-value">Year 3</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-label">GPA</span>
+                            <span class="stat-value">3.31</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-label">Location</span>
+                            <span class="stat-value">Thailand</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-label">DOB</span>
+                            <span class="stat-value">14 Jul 2004</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-label">University</span>
+                            <span class="stat-value">RMUTT</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="bio-card">
+                <h3 class="bio-title">// Bio</h3>
+                <p>
+                    A passionate Computer Science student with a love for creating elegant solutions. 
+                    I enjoy turning complex problems into simple, beautiful code. Always curious, 
+                    always learning, and ready to take on new challenges in the world of technology.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section skills">
+        <div class="container">
+            <h2 class="section-title">Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3 class="category-title">Programming</h3>
+                    <div class="skill-bars">
+                        <div class="skill-item">
+                            <span class="skill-name">HTML/CSS</span>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="--progress: 85%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">JavaScript</span>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="--progress: 75%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Python</span>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="--progress: 70%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">C++</span>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="--progress: 60%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">SQL</span>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="--progress: 65%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3 class="category-title">Tools & Tech</h3>
+                    <div class="tags-container">
+                        <span class="tag">Git</span>
+                        <span class="tag">VS Code</span>
+                        <span class="tag">Figma</span>
+                        <span class="tag">React</span>
+                        <span class="tag">Node.js</span>
+                        <span class="tag">Pandas</span>
+                        <span class="tag">Linux</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3 class="category-title">Soft Skills</h3>
+                    <div class="tags-container">
+                        <span class="tag">Problem Solving</span>
+                        <span class="tag">Teamwork</span>
+                        <span class="tag">Communication</span>
+                        <span class="tag">Time Management</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section projects">
+        <div class="container">
+            <h2 class="section-title">Projects</h2>
+            <p class="section-subtitle">Some of my recent work</p>
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card">
+                    <div class="project-header">
+                        <span class="project-icon">📋</span>
+                        <h3>RMUTT Classroom Assistant</h3>
+                    </div>
+                    <div class="project-body">
+                        <p class="project-desc">
+                            A web application for students to check attendance and view class schedules efficiently.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-badge">React</span>
+                            <span class="tech-badge">Node.js</span>
+                            <span class="tech-badge">MongoDB</span>
+                        </div>
+                    </div>
+                    <div class="project-footer">
+                        <span class="project-type">Web Application</span>
+                        <a href="#" class="project-link">View Details →</a>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card">
+                    <div class="project-header">
+                        <span class="project-icon">🐍</span>
+                        <h3>Retro Snake Game AI</h3>
+                    </div>
+                    <div class="project-body">
+                        <p class="project-desc">
+                            A classic snake game with AI that learns to navigate and find optimal paths using reinforcement learning.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-badge">Python</span>
+                            <span class="tech-badge">Pygame</span>
+                            <span class="tech-badge">AI/ML</span>
+                        </div>
+                    </div>
+                    <div class="project-footer">
+                        <span class="project-type">AI / Game Dev</span>
+                        <a href="#" class="project-link">View Details →</a>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card">
+                    <div class="project-header">
+                        <span class="project-icon">📊</span>
+                        <h3>E-Commerce Data Analyzer</h3>
+                    </div>
+                    <div class="project-body">
+                        <p class="project-desc">
+                            Data analysis tool that processes sales data and generates visual insights through interactive charts.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-badge">Python</span>
+                            <span class="tech-badge">Pandas</span>
+                            <span class="tech-badge">Matplotlib</span>
+                        </div>
+                    </div>
+                    <div class="project-footer">
+                        <span class="project-type">Data Science</span>
+                        <a href="#" class="project-link">View Details →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact">
+        <div class="container">
+            <h2 class="section-title">Contact</h2>
+            <div class="contact-grid">
+                <div class="contact-intro">
+                    <p>Interested in working together? Let's connect!</p>
+                </div>
+                <div class="contact-links">
+                    <a href="https://github.com" class="contact-card" target="_blank" rel="noopener noreferrer">
+                        <span class="contact-icon">⌘</span>
+                        <span class="contact-label">GitHub</span>
+                        <span class="contact-value">@captain-codes</span>
+                    </a>
+                    <a href="https://linkedin.com" class="contact-card" target="_blank" rel="noopener noreferrer">
+                        <span class="contact-icon">in</span>
+                        <span class="contact-label">LinkedIn</span>
+                        <span class="contact-value">Kanokpol Kaewsri</span>
+                    </a>
+                    <a href="mailto:captain@example.com" class="contact-card">
+                        <span class="contact-icon">@</span>
+                        <span class="contact-label">Email</span>
+                        <span class="contact-value">captain@example.com</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>© 2024 Kanokpol Kaewsri. Built with ❤️ and Code.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
